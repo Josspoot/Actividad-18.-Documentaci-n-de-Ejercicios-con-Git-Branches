@@ -1,9 +1,12 @@
-# Documentación de Ejercicios — Determinantes de Matrices
+# Documentación de Ejercicios - Josue Enmanuel Poot Mateo
 
-## Mi data ✌️
-- **Materia:** Fundamentos del Algebra 
-- **Tema:** Cálculo de Determinantes  
-- **Estudiante:** Josue Enmanuel Poot Mateo
+## Información General
+•⁠  ⁠*Materia:* Fundamentos de Álgebra
+•⁠  ⁠*Tema:* Operaciones con Matrices
+•⁠  ⁠*Fecha:* 17 de Noviembre 2024
+•⁠  ⁠*Estudiante:* Josue Enamuel Poot Mateo 
+•⁠  ⁠*Grupo:* B
+
 
 ## Objetivo de la Documentación
 Registrar y explicar los ejercicios realizados sobre el cálculo de determinantes de matrices 2×2 y 3×3 usando diferentes métodos.
@@ -14,10 +17,10 @@ Registrar y explicar los ejercicios realizados sobre el cálculo de determinante
 
 ---
 
-## Ejercicio 1: Cálculo de Determinantes 2×2
+## Ejercicio 1: Cálculo de Determinantes 
 
 ### Enunciado del Problema
-Calcular los determinantes de las siguientes matrices 2×2:
+Calcular los determinantes de las siguientes matrices:
 
 ```math
 A = \begin{pmatrix} 5 & 2 \\ 3 & 1 \end{pmatrix},\quad
@@ -45,7 +48,7 @@ D = \begin{pmatrix} 0 & 5 \\ -5 & 0 \end{pmatrix}
 
 ---
 
-## Ejercicio 2: Determinante de Matriz 3×3
+## Ejercicio 2: Determinante de Matriz:
 
 ### Enunciado del Problema
 
@@ -69,7 +72,7 @@ Método aplicado: **Regla de Sarrus o expansión por cofactores**.
 
 ---
 
-## Ejercicio 3: Método de Cofactores para Determinantes 3×3
+## Ejercicio 3: Método de Cofactores para Determinantes 
 
 ### Enunciado del Problema
 
