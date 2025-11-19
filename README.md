@@ -9,7 +9,7 @@
 
 
 ## Objetivo de la Documentación
-Registrar y explicar los ejercicios realizados sobre el cálculo de determinantes de matrices 2×2 y 3×3 usando diferentes métodos.
+Registrar y explicar los ejercicios realizados sobre el cálculo de determinantes de matrices usando diferentes métodos.
 
 ---
 
